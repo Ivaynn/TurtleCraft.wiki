@@ -220,8 +220,8 @@ Checks a specified condition. If the condition is true, the turtle will execute 
 
 | Condition | Parameter | Arguments |
 | -- | -- | -- |
-| item | item | `<item id>`, all |
-| block | block | `<item id>`, air |
+| item | item | `<item id>`, `all` |
+| block | block | `<item id>`, `air` |
 |       | direction | `forward`, `back`, `left`, `right`, `up`, `down` |
 | counter | name | `<item name>` |
 |         | operation | `=`, `<`, `<=`, `>`, `>=` |
