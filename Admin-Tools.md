@@ -66,7 +66,7 @@ These options can have a significant impact on game balance and may also affect 
 | delay_normal | ≥1 | 40 | Delay in ticks for turtle actions without fuel (20 ticks = 1 second) |
 | delay_fueled | ≥1 | 15 | Delay in ticks for turtle actions with fuel (20 ticks = 1 second) |
 | fuel_multiplier | ≥0 | 100 | Conversion rate from items to fuel points (percentage) |
-| limit_directions | 0/1 | 1 | If false (0), all 6 directions can be use in every instruction |
+| limit_directions | 0/1 | 1 | If false (0), all 6 directions can be used in every instruction |
 | limit_counter_display | 0/1 | 1 | Counter list in the turtle menu is limited to fit the window |
 | launch_strength | ≥0 | 150 | Projectile launch speed, affects trajectory and arrow damage |
 | auto_refresh | 0/1 | 0 | Refresh the open page of the turtle menu when the player is nearby |
@@ -83,7 +83,7 @@ To edit these options, click them in chat and type your value:
 
 # Update Loaded Turtles
 
-To force an updated of every loaded turtle, use this command:
+To force an update of every loaded turtle, use this command:
 
 ```
 /function tc:admin/global_update
