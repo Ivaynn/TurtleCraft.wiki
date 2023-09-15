@@ -1,8 +1,16 @@
 # Importing Instructions
 
-If you want to import pre-made programs, use `/trigger tc.trigger set 1`, replacing `1` with numbers up to `5` will import some examples included with the data pack. 
+If you want to import pre-made programs, use `/trigger tc.trigger set 1`, replacing `1` with numbers up to `5` will import some examples included with the data pack:
 
-If you want to import a different program, follow this [section](#editing-pre-made-programs).
+| ID | Description |
+|--|--|
+| 1 | Dig an 8x8 hole down |
+| 2 | Place an oak sapling. Once it grows, collect the logs and restart. Requires oak saplings |
+| 3 | Build and maintain a carrot farm. Requires dirt, carrots and an equipped hoe |
+| 4 | Move in random directions |
+| 5 | Go to specific coordinates: "target_x", "target_y", "target_z" |
+
+If you want to import a different program, follow [this section](#editing-pre-made-programs).
 
 
 
