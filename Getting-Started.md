@@ -4,13 +4,12 @@ To start using the data pack you'll need a turtle. You can craft an egg using th
 | -- | -- |
 | ![Recipe](https://github.com/Ivaynn/TurtleCraft/assets/130713483/109986d3-0e94-4afa-bf62-1ef606d0c36a) | 6 Cobblestone <br/> 1 Block of Diamond <br/> 1 Observer <br/> 1 Block of Redstone
 
+- The cobblestone can be replaced with cobbled deespslate or blackstone.
 
 
 Turtles have inventories with 15 slots and an additional slot for their equipped tool, which is used for certain tasks.
 
-To access a turtle's inventory, right-click it while sneaking.
-
-The first player who interacts with a turtle becomes its owner and, by default, only they can interact with it.
+To access a turtle's inventory, right-click it while sneaking. The first player who interacts with a turtle becomes its owner and, by default, only they can interact with it.
 
 
 # Turtle Menu
