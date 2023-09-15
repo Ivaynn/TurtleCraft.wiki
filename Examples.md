@@ -53,7 +53,7 @@ It's worth noting that the program can be improved by adding a check to ensure t
 
 # Tree Cutter
 
-Compared to the previous programs, this one is more complex. A similar program is already included in the imports list of the data pack with an ID of 2. This program can be used to easily automate wood farming when coupled with a dispenser filled with bone meal. The turtle needs oak saplings in its inventory and 
+Compared to the previous programs, this one is more complex. A similar program is already included in the imports list of the data pack with an ID of 2. This program can be used to easily automate wood farming when coupled with a dispenser filled with bone meal. The turtle needs oak saplings in its inventory.
 
 ```go
 1  |  if block air forward
