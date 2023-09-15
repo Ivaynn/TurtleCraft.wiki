@@ -70,6 +70,7 @@ These options can have a significant impact on game balance and may also affect 
 | limit_counter_display | 0/1 | 1 | Counter list in the turtle menu is limited to fit the window |
 | launch_strength | ≥0 | 150 | Projectile launch speed, affects trajectory and arrow damage |
 | auto_refresh | 0/1 | 0 | Refresh the open page of the turtle menu when the player is nearby |
+| paused | 0/1 | 0 | If set to 1, turtles won't execute instructions |
 
 To edit these options, click them in chat and type your value:
 
@@ -77,6 +78,7 @@ To edit these options, click them in chat and type your value:
 /scoreboard players set limit_directions tc.options 0
 ```
 
+You can quickly toggle `paused` using `/function tc:admin/toggle`
 
 
 
