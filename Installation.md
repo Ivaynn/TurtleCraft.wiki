@@ -14,6 +14,8 @@
 Using `/gamerule sendCommandFeedback false` makes the chat menu smoother but may hide important information from other data packs.
 
 
+<br>
+
 # How to Uninstall
 
 1. Use `/function tc:admin/uninstall` and click "Yes"
