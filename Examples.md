@@ -24,6 +24,7 @@ With this program, the turtle will place blocks and move forward until it runs o
 In this program, if the condition in line 3 is true (there are still stone blocks in the turtle's inventory), the turtle will execute line 4 and then loop back to line 1 and continue building the bridge. However, if the condition is false (meaning that there are no more stone blocks in the turtle's inventory), line 4 will be skipped, and the turtle will execute line 5 to move one block back, completing its program.
 
 
+<br>
 
 # Cobblestone Generator
 
@@ -50,6 +51,7 @@ This program mines the block in front of the turtle 10 times, inserts the mined 
 It's worth noting that the program can be improved by adding a check to ensure the block in front of the turtle is cobblestone, using `if block minecraft:cobblestone forward`, or by verifying if the item transfer was successful, using `if item minecraft:cobblestone` after using `insert`.
 
 
+<br>
 
 # Tree Cutter
 
@@ -62,7 +64,7 @@ Compared to the previous programs, this one is more complex. A similar program i
 4  |  if block minecraft:oak_log forward
 5  |  line set 8
 6  |  line set 1
-7  |
+7  |  :
 8  |  move forward
 9  |  counter height = value 0
 10 |  unless block minecraft:oak_log up
@@ -70,7 +72,7 @@ Compared to the previous programs, this one is more complex. A similar program i
 12 |  move up
 13 |  counter height += value 1
 14 |  line remove 4
-15 |
+15 |  :
 16 |  move down
 17 |  counter height -= value 1
 18 |  if counter height >= value 1
