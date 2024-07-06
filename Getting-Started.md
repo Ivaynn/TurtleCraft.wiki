@@ -12,6 +12,8 @@ Turtles have inventories with 15 slots and an additional slot for their equipped
 To access a turtle's inventory, right-click it while sneaking. The first player who interacts with a turtle becomes its owner and, by default, only they can interact with it.
 
 
+<br>
+
 # Turtle Menu
 
 Hit a turtle (left-click) to open its 5-page menu:
@@ -24,6 +26,8 @@ Hit a turtle (left-click) to open its 5-page menu:
 | Options | Change turtle's [options](#turtle-options) |
 | More | Credits and useful links |
 
+
+<br>
 
 # Item Interactions
 
@@ -38,6 +42,8 @@ Hit a turtle while sneaking and holding certain items to use them (fuel items ar
 | Start/stop turtle | Lever |
 | Remove turtle (drop items) | Stick |
 
+
+<br>
 
 # Turtle Options
 
