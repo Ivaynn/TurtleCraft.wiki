@@ -1,8 +1,13 @@
 
-![Edit Menu](https://github.com/Ivaynn/TurtleCraft/assets/130713483/1cdc5f02-b1dd-412b-96b2-b328ab1d0a58)
+<img src="https://github.com/Ivaynn/TurtleCraft/assets/130713483/ba2195fc-8636-48c6-8ed0-92b1413303a9" width="50%">
 
+This is the "Edit" page of a turtle's menu. It provides an intuitive user interface that allows you to create your own programs by clicking the text in chat.
 
-This is the "Edit" page of a turtle's menu. It provides an intuitive user interface that allows you to create your own programs by clicking the text in chat. Some arguments require information from the player's selected item, such as `<item id>` to get the item ID or `<name>` to get the custom name for counter instructions.
+The buttons at the top of this page let you change the current page, remove, cut, copy and paste the selected line, move it up or down and toggle a Numpad (that can be seen in the bottom right corner).
+
+Clicking the line number of the selected line toggles a breakpoint for that line, changing the line number's color to red (line 6 of this image). When running a program, the turtle pauses before running a line with a breakpoint.
+
+<br>
 
 The instructions available are listed here, and more details about each one and how to use it can be found below the list.
 
@@ -22,7 +27,7 @@ The instructions available are listed here, and more details about each one and 
 | [unless](#unless) | `item` / `block` / `counter`, ... | Has the opposite result of "if" |
 | [line](#line) | `operation`, `line` | Continue running the program from the selected line |
 | [counter](#counter) | `name`, `operation`, `type`, `value` | Do operations with integers, each "name" has one "value" |
-| [*empty*](#other-instructions) | - | Empty line, used to organize programs |
+| [comment](#comment) | `text` | Comment line, used to organize programs |
 | [wait](#other-instructions) | - | Do nothing for one action |
 | [fuel](#fuel) | `item`, `count` | Convert items from inventory into fuel |
 | [pause](#other-instructions) | - | Pause the Turtle, can be resumed from this point |
@@ -30,6 +35,7 @@ The instructions available are listed here, and more details about each one and 
 | [remove](#other-instructions) | - | Remove Turtle and drop all items |
 
 
+<br>
 
 # Move
 
@@ -45,7 +51,7 @@ Examples:
 2 | move back
 ```
 
-
+<br>
 
 # Turn
 
@@ -62,7 +68,7 @@ Examples:
 2 | turn right
 ```
 
-
+<br>
 
 # Mine
 
@@ -80,7 +86,7 @@ Examples:
 2 | mine down
 ```
 
-
+<br>
 
 # Attack
 
@@ -99,7 +105,7 @@ Examples:
 2 | attack up
 ```
 
-
+<br>
 
 # Harvest
 
@@ -116,7 +122,7 @@ Examples:
 2 | harvest down
 ```
 
-
+<br>
 
 # Use
 
@@ -135,7 +141,7 @@ Examples:
 4 | use minecraft:shulker_box forward
 ```
 
-
+<br>
 
 # Insert
 
@@ -152,8 +158,7 @@ Examples:
 2 | insert minecraft:diamond down
 ```
 
-
-
+<br>
 
 # Take
 
@@ -170,8 +175,7 @@ Examples:
 2 | take minecraft:diamond down
 ```
 
-
-
+<br>
 
 # Drop
 
@@ -188,7 +192,7 @@ Examples:
 2 | drop minecraft:diamond
 ```
 
-
+<br>
 
 # Grab
 
@@ -205,7 +209,7 @@ Examples:
 2 | grab minecraft:diamond
 ```
 
-
+<br>
 
 # If
 
@@ -223,10 +227,10 @@ Checks a specified condition. If the condition is true, the turtle will execute 
 | item | item | `<item id>`, `all` |
 | block | block | `<item id>`, `air` |
 |       | direction | `forward`, `back`, `left`, `right`, `up`, `down` |
-| counter | name | `<item name>` |
+| counter | name | `<name>` |
 |         | operation | `=`, `<`, `<=`, `>`, `>=` |
 |         | type | `value`, `counter` |
-|         | value/counter | `<int>` / `<item name>` |
+|         | value/counter | `<int>` / `<name>` |
 
 Examples:
 ```go
@@ -236,7 +240,7 @@ Examples:
 4 | if counter test2 > counter test1 
 ```
 
-
+<br>
 
 # Unless
 
@@ -248,9 +252,7 @@ Examples:
 2 | unless counter test3 = value 2
 ```
 
-
-
-
+<br>
 
 # Line
 
@@ -273,28 +275,32 @@ Examples:
 3 | line remove 2
 ```
 
-
-
+<br>
 
 # Counter
 
 This instruction creates counters (integer variables). These are unique to each turtle and can be used to store information, do operations, count steps, etc.
 
-You can see a list of counters in the "Counters" page of a turtle's menu. Counters are cleared when a turtle restarts. If an undefined counter is used it assumes value 0.
+You can see a list of counters in the "Counters" page of a turtle's menu. Counters are cleared when a turtle restarts if its "Clear Counters" option is enabled. If an undefined counter is used, it assumes value 0.
+
+To set the counter's `<name>` argument, you can use:
+- Any item (it uses the item ID)
+- A renamed item (it uses the item's name)
+- A book and quill (it uses the text on the first page)
 
 Counters can do operations (similar to scoreboards) with values from different sources:
 - value  -  a specified integer
-- counter  -  another counter
-- pos  -  turtle's coordinates (x, y or z)
-- fuel  -  current fuel level
+- counter  -  another counter's value
+- pos  -  the turtle's position or rotation (x, y, z, r)
+- fuel  -  the current fuel level
 - random  -  a random number between 1 and the specified value
 
 | Parameter | Arguments |
 | -- | -- |
-| name | `<item name>` |
+| name | `<name>` |
 | operation | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, `<`, `>` |
 | type | `value`, `counter`, `pos`, `fuel`, `random` |
-| value | `<int>` / `<item name>` / `x`, `y`, `z` |
+| value | `<int>` / `<name>` / `x`, `y`, `z`, `r` |
 
 
 Examples:
@@ -306,8 +312,26 @@ Examples:
 5 | counter test5 = random 3
 ```
 
+<br>
+
+# Comment
+
+A simple comment line, used to organize programs. It gets skipped when running the program. By default the comment text is empty and can be used as an empty line. Comment lines can't have breakpoints.
+
+To change the comment text, hold a Book and Quill with the comment text written on the first page (this also works for counter names).
+
+| Parameter | Arguments |
+| -- | -- |
+| comment | `text` |
 
 
+Examples:
+```go
+1 | : This is a comment
+2 | : 
+```
+
+<br>
 
 # Fuel
 
@@ -326,10 +350,9 @@ Examples:
 2 | fuel blaze_rod 5
 ```
 
-
-
+<br>
 
 # Other Instructions
 
-The instructions `empty`, `wait`, `pause`, `stop` and `remove` don't require any extra information.
+The instructions `wait`, `pause`, `stop` and `remove` don't require any extra information.
 
