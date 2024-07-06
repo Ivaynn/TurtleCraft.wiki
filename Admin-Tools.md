@@ -1,7 +1,7 @@
 The admin tools are a set of commands that can be used to manage the data pack. These use `/function` and `/scoreboard` commands, meaning only players with access to these can use them (server operators or worlds with cheats enabled).
 
 
-
+<br>
 
 # Get Turtle Egg
 
@@ -12,7 +12,7 @@ To give yourself a turtle egg without having to craft it, use this command:
 ```
 
 
-
+<br>
 
 # List of Turtles
 
@@ -27,7 +27,7 @@ This list includes information about each turtle, such as its name, status, owne
 Displays some general statistics, such as the total amount of turtles that have been created, how many of those are in loaded and unloaded chunks, and how many have been removed for being invalid.
 
 
-
+<br>
 
 # Data Pack Options
 
@@ -37,51 +37,53 @@ To view a list of options for the data pack, you can use this command:
 /function tc:admin/options
 ```
 
-The performance options are the most important when trying to reduce lag caused by the data pack:
+| Option | Description |
+|--|--|
+| Max Turtle Count | Stops turtle spawns after reaching this threshold |
+| Max Actions Per Tick | Global action limit per tick - all turtles contribute to the action count |
+| Max Program Length | Maximum program length, checked only when editing the program |
+| Delay - Normal | Delay in ticks for turtle actions without fuel (20 ticks = 1 second) |
+| Delay - Fueled | Delay in ticks for turtle actions with fuel (20 ticks = 1 second) |
+| Fuel Multiplier | Conversion rate from items to fuel points (percentage) |
+| Launch Strength | Projectile launch speed, affects trajectory and arrow damage |
+| Paused | If enabled, turtles won't execute instructions |
+| Skip Delay | If enabled, ignore action delay for `if`, `unless`, `line`, `counter`, `comment` |
+| Show Warnings | If enabled, show warnings in chat (for every player) |
+| Limit Directions | If enabled, certain directions are hidden while editing instructions |
+| Global Updates | If enabled, update loaded turtles every 5 seconds and remove invalid entities |
+| Locked Turtles | If enabled, only the owner of a locked turtle can interact with it |
+| Auto Refresh | If enabled, refresh the current page of the turtle menu when the player is nearby |
+| Ride Turtles | If enabled, players can ride turtles while they move |
+| Use Tools | If enabled, turtles can equip and use tools |
+| Use Discs | If enabled, music discs can be used to store programs |
+| Use Fuel | If enabled, turtles can consume certain items to get fuel |
+| Change Appearance | If enabled, certain blocks can be used to change a turtle's appearance |
+| Limit Counter Display | If enabled, the number of counters in their page is limited to fit the window |
 
-| Option | Value | Default | Description |
-|--|--|--|--|
-| max_turtle_count | ≥1 | 100 | Stops turtle spawns after reaching this threshold |
-| max_actions_tick | ≥1 | 20 | Global action limit per tick - all turtles contribute to the action count |
-| max_length | ≥1 | 999 | Maximum program length, checked only when editing the program |
-| skip_purple_delay | 0/1 | 1 | Ignore action delay for `if`, `unless`, `line`, `counter`, `empty`|
-| global_update | 0/1 | 1 | Update loaded turtles every 5 seconds and remove invalid entities |
 
 
-These options can be used to toggle some functionalities of the data pack:
-
-| Option | Value | Default | Description |
-|--|--|--|--|
-| ride_turtles | 0/1 | 0 | Allow/disallow players to ride moving turtles |
-| use_tools | 0/1 | 1 | Enable/disable equipping turtles with tools |
-| use_discs | 0/1 | 1 | Enable/disable saving and loading instructions using music discs |
-| use_fuel | 0/1 | 1 | Enable/disable fuel-related features |
-| change_appearance | 0/1 | 1 | Enable/disable using certain blocks to change a turtle's appearance |
-| locked_turtles | 0/1 | 1 | Enable/disable locking turtles to only allow their owners to edit them |
-
-
-These options can have a significant impact on game balance and may also affect performance:
-| Option | Value | Default | Description |
-|--|--|--|--|
-| delay_normal | ≥1 | 40 | Delay in ticks for turtle actions without fuel (20 ticks = 1 second) |
-| delay_fueled | ≥1 | 15 | Delay in ticks for turtle actions with fuel (20 ticks = 1 second) |
-| fuel_multiplier | ≥0 | 100 | Conversion rate from items to fuel points (percentage) |
-| limit_directions | 0/1 | 1 | If false (0), all 6 directions can be used in every instruction |
-| limit_counter_display | 0/1 | 1 | Counter list in the turtle menu is limited to fit the window |
-| launch_strength | ≥0 | 150 | Projectile launch speed, affects trajectory and arrow damage |
-| auto_refresh | 0/1 | 0 | Refresh the open page of the turtle menu when the player is nearby |
-| paused | 0/1 | 0 | If set to 1, turtles won't execute instructions |
-
-To edit these options, click them in chat and type your value:
+To edit these options, simply click them in chat. To insert custom values, type your value at the end of the command:
 
 ```
-/scoreboard players set limit_directions tc.options 0
+/scoreboard players set max_turtle_count tc.options 10
 ```
 
-You can quickly toggle `paused` using `/function tc:admin/toggle`
+
+<br>
+
+# Toggle
+
+This command quickly enables/disables the `Paused` data pack option. If you want to quickly stop all turtles, you can use this command:
+
+```
+/function tc:admin/toggle
+```
+
+Note that this doesn't actually stop their program, so that they can continue what they were doing when this command is used again.
 
 
 
+<br>
 
 # Update Loaded Turtles
 
@@ -97,7 +99,33 @@ This can be useful when the entities that make up a turtle become de-synchronize
 
 
 
+<br>
 
+# Bypass Locks
+
+Players with the tag `tc.bypass_locks` can interact with turtles even if they are locked.
+
+You can use this command to quickly enable/disable this tag for yourself:
+
+```
+/function tc:admin/bypass_locks
+```
+
+
+
+<br>
+
+# Upgrade Disc
+
+If you upgrade the data pack version, turtles should upgrade their data automaticaly. However, programs stored in turtle discs have to be manually upgraded to the new version of the data pack. To do this, hold the disc and use this command:
+
+```
+/function tc:admin/upgrade_disc
+```
+
+
+
+<br>
 
 # Uninstall
 
