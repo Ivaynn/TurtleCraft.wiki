@@ -52,5 +52,7 @@ Every turtle has this list of toggleable options that affect its behavior:
 | Safe Mine | Prevent the turtle from mining important blocks and containers |
 | Show Text | Display the current instruction above the turtle, useful for debugging |
 | Damage Players | The attack instruction can damage and kill players |
+| Clear Counters | Counters are cleared on program start |
+| Silent | Stops the turtle's sounds |
 
 These options are considered part of a turtle's program since they affect how it behaves.
