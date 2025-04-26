@@ -1,4 +1,4 @@
-Welcome to the TurtleCraft wiki!
+Welcome to the TurtleCraft wiki! The latest update was for v1.2.0, made for Minecraft 1.21.5
 
 - [Installation](https://github.com/Ivaynn/TurtleCraft/wiki/Installation)
 - [Getting Started](https://github.com/Ivaynn/TurtleCraft/wiki/Getting-Started)
