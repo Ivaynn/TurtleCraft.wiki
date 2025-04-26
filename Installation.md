@@ -18,7 +18,7 @@ Using `/gamerule sendCommandFeedback false` makes the chat menu smoother, but ma
 
 # How to Uninstall
 
-1. Use `/function tc:admin/uninstall` and click "Yes"
+1. Use `/function turtlecraft:admin/uninstall` and click "Yes"
 2. Remove the data pack from the "datapacks" folder of your world
 3. If you reload before removing this file, you will reinstall the data pack
 
