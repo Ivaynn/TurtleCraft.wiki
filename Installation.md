@@ -9,9 +9,9 @@
 4. Go back to the game
 5. If you're creating a new world, move the data pack from "Available" to "Selected"
 6. Enter the world or use `/reload`
-7. If installed correctly, you will be able to use `/trigger tc.trigger`
+7. If installed correctly, you will be able to use `/trigger TurtleCraft`
 
-Using `/gamerule sendCommandFeedback false` makes the chat menu smoother but may hide important information from other data packs.
+Using `/gamerule sendCommandFeedback false` makes the chat menu smoother, but may hide important information from other data packs.
 
 
 <br>
@@ -22,4 +22,4 @@ Using `/gamerule sendCommandFeedback false` makes the chat menu smoother but may
 2. Remove the data pack from the "datapacks" folder of your world
 3. If you reload before removing this file, you will reinstall the data pack
 
-This removes everything related to the data pack except for entities in unloaded chunks. To remove any remaining turtle entities, use `/kill @e[tag=tc.turtle]` once their chunks are loaded.
+This removes everything related to the data pack except for entities in unloaded chunks. To remove any remaining turtle entities, use `/kill @e[tag=turtlecraft.turtle]` once their chunks are loaded.
