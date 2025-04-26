@@ -8,7 +8,7 @@ The admin tools are a set of commands that can be used to manage the data pack. 
 To give yourself a turtle egg without having to craft it, use this command:
 
 ```
-/function tc:admin/get_egg
+/function turtlecraft:admin/get_egg
 ```
 
 
@@ -19,7 +19,7 @@ To give yourself a turtle egg without having to craft it, use this command:
 To see a list of every loaded turtle, use this command:
 
 ```
-/function tc:admin/turtle_list
+/function turtlecraft:admin/turtle_list
 ```
 
 This list includes information about each turtle, such as its name, status, owner, fuel, id, position and dimension.
@@ -34,7 +34,7 @@ Displays some general statistics, such as the total amount of turtles that have 
 To view a list of options for the data pack, you can use this command:
 
 ```
-/function tc:admin/options
+/function turtlecraft:admin/options
 ```
 
 | Option | Description |
@@ -65,7 +65,7 @@ To view a list of options for the data pack, you can use this command:
 To edit these options, simply click them in chat. To insert custom values, type your value at the end of the command:
 
 ```
-/scoreboard players set max_turtle_count tc.options 10
+/scoreboard players set max_turtle_count turtlecraft.options 10
 ```
 
 
@@ -76,7 +76,7 @@ To edit these options, simply click them in chat. To insert custom values, type 
 This command quickly enables/disables the `Paused` data pack option. If you want to quickly stop all turtles, you can use this command:
 
 ```
-/function tc:admin/toggle
+/function turtlecraft:admin/toggle
 ```
 
 Note that this doesn't actually stop their program, so that they can continue what they were doing when this command is used again.
@@ -90,7 +90,7 @@ Note that this doesn't actually stop their program, so that they can continue wh
 To force an update of every loaded turtle, use this command:
 
 ```
-/function tc:admin/global_update
+/function turtlecraft:admin/global_update
 ```
 
 Turtles update automatically every time they move, run an instruction, or are interacted with. However, idle turtles don't update automatically in order to improve performance.
@@ -103,24 +103,24 @@ This can be useful when the entities that make up a turtle become de-synchronize
 
 # Bypass Locks
 
-Players with the tag `tc.bypass_locks` can interact with turtles even if they are locked.
+Players with the tag `turtlecraft.bypass_locks` can interact with turtles even if they are locked.
 
 You can use this command to quickly enable/disable this tag for yourself:
 
 ```
-/function tc:admin/bypass_locks
+/function turtlecraft:admin/bypass_locks
 ```
 
 
 
 <br>
 
-# Upgrade Disc
+# Upgrade
 
-If you upgrade the data pack version, turtles should upgrade their data automaticaly. However, programs stored in turtle discs have to be manually upgraded to the new version of the data pack. To do this, hold the disc and use this command:
+If you upgraded from the previous data pack version, you need to use this function to update turtles and selected items so that they work again.
 
 ```
-/function tc:admin/upgrade_disc
+/function turtlecraft:admin/upgrade
 ```
 
 
@@ -132,11 +132,11 @@ If you upgrade the data pack version, turtles should upgrade their data automati
 To uninstall the data pack, use this command:
 
 ```
-/function tc:admin/uninstall
+/function turtlecraft:admin/uninstall
 ```
 
 This removes everything related to the data pack, including turtles in loaded chunks (dropping all the items).
 
-Turtles in unloaded chunks can't be removed, but you can use `/kill @e[tag=tc.turtle]` to remove them once they are loaded again. This will drop their items, but the equipped tool will have a hidden tag that will make the item invalid if the data pack is installed again.
+Turtles in unloaded chunks can't be removed, but you can use `/kill @e[tag=turtlecraft.turtle]` to remove them once they are loaded again. This will drop their items, but the equipped tool will have a hidden tag that will make the item invalid if the data pack is installed again.
 
 If the data pack isn't removed from the world files, reloading the world will reinstall it.
