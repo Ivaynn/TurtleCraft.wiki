@@ -340,7 +340,7 @@ Makes the turtle consume fuel items from its inventory. Count must be greater th
 
 | Parameter | Arguments |
 | -- | -- |
-| item | `any`, `coal`, `charcoal`, `coal_block`, `blaze_rod`. `lava_bucket` |
+| item | `any`, `coal`, `charcoal`, `coal_block`, `blaze_rod`, `lava_bucket` |
 | count | `<int>` |
 
 
